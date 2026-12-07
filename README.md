@@ -66,13 +66,6 @@
 | **ISRO** · AI/ML Engineer Intern · 2024 | Solar insolation forecasting from satellite data: a pipeline with **99.9%** data integrity, and LSTM models with **25% lower** prediction error. Yes, rocket fuel guy at the space agency. |
 | **Cre-Art Solutions** · Software Engineer Intern · 2023 | Django REST APIs **20% faster** for a trading platform handling 50K+ transactions a day. Real-time checks that cut accounting discrepancies by **18%**. |
 
-## 🧰 Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,swift,ts,js,java,cpp,go,rust&perline=11" alt="Python, PyTorch, TensorFlow, scikit-learn, Swift, TypeScript, JavaScript, Java, C++, Go, Rust"><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,react,nextjs,postgres,mongodb,aws,gcp,docker,linux&perline=11" alt="FastAPI, Django, Node.js, React, Next.js, PostgreSQL, MongoDB, AWS, GCP, Docker, Linux">
-</p>
-
 ## 📜 Patch notes for this README
 
 ```diff
