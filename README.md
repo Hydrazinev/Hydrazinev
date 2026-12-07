@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Vaidik 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=ML+engineer+who+ships+the+app+too.;Models+on+Jetsons%2C+GPUs+and+satellites.;Apps+on+Mac%2C+iPad+and+the+web.;Named+after+rocket+fuel.+Interned+at+a+space+agency." alt="ML engineer who ships the app too. Models on Jetsons, GPUs and satellites. Apps on Mac, iPad and the web. Named after rocket fuel. Interned at a space agency.">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&lines=ML+engineer+who+ships+the+app+too.;Models+on+Jetsons%2C+GPUs+and+satellite+data.;Apps+on+Mac%2C+iPad+and+the+web.;Named+after+rocket+fuel.+Interned+at+a+space+agency." alt="ML engineer who ships the app too. Models on Jetsons, GPUs and satellite data. Apps on Mac, iPad and the web. Named after rocket fuel. Interned at a space agency.">
 </p>
 
 <p align="center">
@@ -91,7 +91,7 @@ class Vaidik:
 - "I'm currently working on Python"
 - "I'm looking for help with learning AI/ML"
   v2026.12
-+ Shipped ML to satellites, edge GPUs and serverless GPUs
++ Shipped ML on satellite data, edge GPUs and serverless GPUs
 + Now builds the Mac, iPad and web apps around the models too
 + Writes the tests first (most of the time)
   Anime consumption: unchanged. Gojo stays. 🕶️
