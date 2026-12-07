@@ -16,18 +16,14 @@
 
 ---
 
-```python
-class Vaidik:
-    location   = "Long Beach, CA"
-    studying   = "MS Computer Science @ Cal State Long Beach (May 2027)"
-    was        = ["Software Engineer (Data & ML) @ Technolee",
-                  "AI/ML Engineer Intern @ ISRO",
-                  "Software Engineer Intern @ Cre-Art Solutions"]
-    good_at    = ["ML that leaves the notebook", "computer vision",
-                  "time-series forecasting", "full-stack apps around the model"]
-    looking_for = "Software / ML engineering roles"
-    powered_by = "anime, and the fear of a failing test suite"
-```
+## 🙋 About me
+
+- 🎓 **Master's in Computer Science** at Cal State Long Beach, graduating May 2027
+- 💼 **1 year as a Software Engineer (Data & ML)**, plus internships at **ISRO** (India's space agency) and a trading-platform company
+- 🧠 I build **AI that works in the real world**: on small devices, on cloud servers, and inside apps people actually use
+- 📍 Based in **Long Beach, CA** · AWS Certified Solutions Architect
+- 🎯 Looking for **Software Engineer / ML Engineer** roles
+- 🍿 Off the clock: anime. (That's why Gojo is here.)
 
 ## 🛠️ Things I built recently
 
@@ -53,18 +49,11 @@ class Vaidik:
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>💿 <a href="https://github.com/Hydrazinev/venus">Venus</a></h3>
       Your iPad becomes a record player. It plays your own YouTube Music account on a spinning vinyl that takes its colors from each album cover. Swipe the record to skip.
       <br><br>
       SwiftUI · WebKit · AVFoundation · 200+ tests · installs with one Terminal command
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/Hydrazinev/Rate-My-Professor">Rate My Professor bot</a></h3>
-      Ask "easiest CS professors at UCLA?" in plain English and get ratings and real student comments, streamed back.
-      <br><br>
-      Agentic RAG · FastAPI + WebSockets · LangChain · Pinecone · OpenAI<br>
-      Checks retrieval <i>before</i> generating, then falls back to a live lookup when the index doesn't know
     </td>
   </tr>
 </table>
